@@ -1,0 +1,12 @@
+# Only deploy public-facing website assets.
+# Keep project docs, deployment scripts, and database/server setup files private from public hosting.
+/docs/
+/supabase/
+/scripts/
+/.github/
+/README.md
+/vercel.json
+/.gitignore
+/config.example.js
+/.env
+/.env.*
