@@ -1,0 +1,12 @@
+project_id = "anchor-local"
+[functions.device-ingest]
+verify_jwt = false # Device uses one-time provisioned secret, NOT a Supabase user JWT
+[functions.provision-device]
+verify_jwt = true
+[functions.send-test-push]
+verify_jwt = true
+[functions.delete-account]
+verify_jwt = true
+
+[functions.push-identity-token]
+verify_jwt = true
