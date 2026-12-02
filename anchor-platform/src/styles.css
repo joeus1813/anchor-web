@@ -43,3 +43,10 @@
 #auth-error{overflow-wrap:anywhere}
 button:disabled{cursor:not-allowed}
 @media(max-width:480px){.ed-hero-text h1{font-size:clamp(44px,12vw,72px);letter-spacing:-.085em}.modal-layer{padding:12px}.modal-layer .form-actions{flex-wrap:wrap}.modal-layer .form-actions .button{white-space:normal}}
+
+/* Pilot feedback: prevent overlapping headline glyphs across browser/font fallbacks. */
+.ed-hero-text h1{font-stretch:normal;letter-spacing:-.045em;line-height:.93;font-weight:800;font-size:clamp(64px,7.25vw,132px);max-width:100%}
+.ed-hero-text h1>span:not(.ed-outline){letter-spacing:-.035em}
+.ed-hero-text h1>.ed-outline{display:inline-block;color:var(--ed-ink);-webkit-text-stroke:0;letter-spacing:-.035em;font-size:.88em}
+@media(max-width:780px){.ed-hero-text h1{font-size:clamp(48px,12.5vw,100px)}}
+@media(max-width:480px){.ed-hero-text h1{font-size:clamp(40px,11.8vw,66px);letter-spacing:-.04em;line-height:.95}.ed-hero-text h1>.ed-outline{letter-spacing:-.025em}}
