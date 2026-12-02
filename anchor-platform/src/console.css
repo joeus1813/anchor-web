@@ -1,0 +1,224 @@
+/* ANCHOR Control — restrained editorial management UI.
+   Deliberately separate from the public marketing site. */
+#app-root {
+  --console-ink: #191b1a;
+  --console-accent: #f36a20;
+  --console-paper: #f3f1ec;
+  --console-line: #d9d7d1;
+  --console-muted: #6f7270;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--console-ink);
+  letter-spacing: -.012em;
+}
+#app-root button:focus-visible,#app-root a:focus-visible,.modal-layer button:focus-visible,
+.modal-layer input:focus-visible,.modal-layer select:focus-visible{
+  outline: 2px solid var(--console-accent); outline-offset: 3px;
+}
+#app-root .app-layout {grid-template-columns:256px minmax(0,1fr); background:var(--console-paper);}
+#app-root .sidebar {padding:0; background:#1b1d1b; color:#efeee9; border-right:0;}
+#app-root .sidebar-logo {padding:30px 28px 37px; border-bottom:1px solid #383a37;}
+#app-root .console-brand {border:0;background:transparent;display:flex;align-items:center;gap:10px;padding:0;color:#f5f3ef;cursor:pointer;}
+#app-root .console-brand img {width:29px;height:29px;filter:grayscale(1) brightness(4);}
+#app-root .console-brand span {font-weight:900;letter-spacing:-1.3px;font-size:24px;}
+#app-root .console-brand small {align-self:flex-end;padding-bottom:3px;margin-left:4px;color:#888f8a;font:700 9px/1 Arial;letter-spacing:1.4px;}
+#app-root .sidebar-top-label {display:flex;justify-content:space-between;margin:34px 28px 17px;color:#8f938e;font-size:9px;letter-spacing:1.3px;font-weight:700;}
+#app-root .sidebar-top-label span {color:#646966;}
+#app-root .side-nav{padding:0 14px;gap:1px;}
+#app-root .side-nav button{display:flex;align-items:center;gap:14px;color:#bdbeba; padding:15px 15px;min-height:50px;border-radius:0;background:transparent;font-size:14px;font-weight:550;letter-spacing:-.2px;position:relative;}
+#app-root .side-nav button:hover{background:#262926;color:#fff;}
+#app-root .side-nav button.active{color:#fff;background:#30322f;}
+#app-root .side-nav button.active:before{position:absolute;content:"";left:-14px;top:0;height:100%;width:3px;background:var(--console-accent);}
+#app-root .nav-index{font:700 9px/1.3 Arial;letter-spacing:.5px;color:#777b75;width:24px;flex-shrink:0;}
+#app-root .side-nav button.active .nav-index{color:var(--console-accent);}
+#app-root .side-nav button .nav-count{margin-left:auto;background:#fa741d;color:#151515;border-radius:2px;min-width:20px;text-align:center;font-size:11px;padding:2px 4px;}
+#app-root .sidebar-system{border-top:1px solid #343734;padding:24px 27px;margin:0 0 0;}
+#app-root .sidebar-system>span{display:block;color:#91978e;font-size:9px;letter-spacing:1.1px;font-weight:700;}
+#app-root .sidebar-system strong{display:block;font-weight:900;font-size:21px;letter-spacing:-.5px;color:#f5f3ee;margin:11px 0;}
+#app-root .sidebar-system p{font-size:11px;line-height:1.75;color:#a5aaa3;margin:0;}
+#app-root .sidebar-footer{padding:18px 26px 23px;border-top:1px solid #343734;display:flex;align-items:end;justify-content:space-between;gap:8px;margin:0;}
+#app-root .sidebar-user{min-width:0;max-width:184px;}
+#app-root .sidebar-user small{font-size:9px;letter-spacing:1.2px;color:#8b918b;display:block;margin-bottom:7px;}
+#app-root .sidebar-user strong{font-size:11px;line-height:1.3;color:#ecece9;display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;}
+#app-root .side-exit{background:none;color:#f6f3ec;border:none;font-size:23px;}
+#app-root .app-topbar{height:74px;padding:0 clamp(24px,3.1vw,56px);border-bottom:1px solid var(--console-line);background:#faf9f6;}
+#app-root .breadcrumbs{font-size:10px;font-weight:800;letter-spacing:1.4px;color:#5e625f;}
+#app-root .breadcrumbs span{padding:0 12px;color:#c5c5c0;}
+#app-root .breadcrumbs strong{font-weight:900;color:#1d211d;text-transform:uppercase;}
+#app-root .topbar-right{gap:17px;}
+#app-root .mode-pill{border:0;border-radius:0;background:transparent;color:#727671;padding:0;font-size:9px;letter-spacing:1px;font-weight:800;}
+#app-root .mode-pill.live{color:#686c66;background:transparent;}
+#app-root .console-activity-button{background:none;border:0;border-left:1px solid #d8d9d3;padding-left:16px;color:#2d302c;font:800 10px Arial;letter-spacing:.7px;}
+#app-root .console-activity-button b{margin-left:6px;color:var(--console-accent)}
+#app-root .topbar-avatar{border-radius:3px;background:#eceae4;border:1px solid #d1d0ca;color:#222;font-size:13px;width:32px;height:32px;box-shadow:none;}
+#app-root .app-body{max-width:1540px;padding:55px clamp(24px,4vw,64px) 54px;}
+#app-root .app-footer{border-top-color:var(--console-line);margin-top:55px;font:700 9px Arial;letter-spacing:.85px;color:#858881;}
+#app-root .console-sandbox{padding:13px 18px;margin-bottom:32px;border-left:4px solid #ee7c28;background:#fff5e8;font-size:11px;line-height:1.7;}
+#app-root .console-sandbox b{letter-spacing:1.4px;}
+#app-root .page-intro{margin-bottom:30px;align-items:end;}
+#app-root .page-kicker{font:800 10px/1.4 Arial;letter-spacing:1.7px;color:var(--console-accent);}
+#app-root .page-title{font:900 clamp(36px,3.3vw,58px)/1.02 Arial,sans-serif;letter-spacing:-2.4px;margin:13px 0 14px;color:#1f2220;}
+#app-root .page-subtitle{color:#6d726e;font-size:14px;max-width:580px;line-height:1.6;}
+#app-root .button{border-radius:2px;box-shadow:none;font-size:11px;letter-spacing:.25px;min-height:43px;transition:background .16s,border-color .16s,transform .16s;padding:14px 18px;}
+#app-root .button:hover{transform:translateY(-1px);}
+#app-root .button-dark{background:#232522;border-color:#232522;color:#fff;}
+#app-root .button-orange{background:var(--console-accent);color:#161718;}
+#app-root .button-outline{background:transparent;border:1px solid #d0d0ca;color:#212421;}
+#app-root .button-outline:hover{border-color:#777c76;background:#fafaf7;}
+#app-root .panel,#app-root .garage-card{background:#faf9f6;border:1px solid #d7d7d0;border-radius:2px;box-shadow:none;}
+#app-root .panel.pad{padding:27px;}
+#app-root .panel-head{border-bottom:1px solid var(--console-line);padding-bottom:17px;margin-bottom:16px;}
+#app-root .panel-head h2{font-size:15px;letter-spacing:-.3px;}
+#app-root .panel-head span{font-size:11px;color:#757975;}
+#app-root .main-grid,#app-root .content-grid{gap:18px;}
+#app-root .section-stack{gap:18px;}
+#app-root .action-tile{border-radius:1px;}
+#app-root .status-tag{border-radius:2px;text-transform:uppercase;font-size:9px;letter-spacing:.5px;}
+#app-root .setup-row{border-bottom:1px solid var(--console-line);}
+#app-root .setup-row strong{font-size:13px;}
+#app-root .setup-row small{color:#787c76;font-size:11px;}
+#app-root .garage-card:hover{box-shadow:none;border-color:#e07b35;}
+#app-root .garage-icon{border-radius:2px;background:#eceae4;}
+#app-root .findmy-card{border-radius:2px;background:#222523;}
+#app-root .findmy-features .panel{border-radius:2px;}
+#app-root .security-hero{border-radius:2px;}
+#app-root .report-sheet{border-radius:2px;}
+#app-root .inset-note{border-radius:2px;}
+#app-root .event-row{border-bottom:1px solid var(--console-line);}
+#app-root .event-icon{border-radius:2px;background:#eeeae2;}
+#app-root .event-icon.alert{background:#fff0e2;}
+#app-root .field input,#app-root .field select,#app-root .field textarea{border-radius:2px;background:#fff;}
+#app-root .field label{font-size:11px;font-weight:700;}
+/* Overview: information-first, without stacked icon tiles */
+#app-root .console-page-heading{padding:0 0 37px;}
+#app-root .console-heading-row,#app-root .console-label-line{display:flex;justify-content:space-between;align-items:center;gap:16px;color:#797c77;font:800 9px/1.4 Arial;letter-spacing:1.3px;}
+#app-root .console-heading-row span:first-child{color:var(--console-accent);}
+#app-root .console-page-heading h1{font:900 clamp(44px,4.2vw,75px)/.97 Arial,sans-serif;letter-spacing:-3.9px;margin:25px 0 18px;color:#191c1a;}
+#app-root .console-page-heading h1 em{font-style:normal;color:#ef6e2b;}
+#app-root .console-page-heading>p{font-size:14px;color:#686d67;line-height:1.6;margin:0;}
+#app-root .console-statline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #c8c9c2;border-bottom:1px solid #c8c9c2;margin-bottom:26px;}
+#app-root .console-statline>div{padding:20px 24px 21px;display:flex;align-items:baseline;justify-content:space-between;gap:13px;border-right:1px solid #c8c9c2;}
+#app-root .console-statline>div:first-child{padding-left:0;}
+#app-root .console-statline>div:last-child{border-right:none;}
+#app-root .console-statline span{font:800 9px Arial;letter-spacing:1.1px;color:#676b65;}
+#app-root .console-statline strong{font:900 clamp(30px,3.2vw,50px)/1 Arial;letter-spacing:-1.6px;color:#20221f;}
+#app-root .console-dashboard-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,.9fr);gap:18px;}
+#app-root .console-current,#app-root .console-next{min-width:0;display:flex;flex-direction:column;}
+#app-root .console-current{background:#242623;color:#f6f5ef;min-height:470px;position:relative;overflow:hidden;}
+#app-root .console-current .console-label-line{padding:24px 28px;color:#b1b8ae;border-bottom:1px solid #444742;position:relative;z-index:1;}
+#app-root .console-current .console-label-line span:first-child{color:#ff7a32;}
+#app-root .console-current-main{position:relative;padding:45px 32px 32px;flex:1;overflow:hidden;}
+#app-root .console-device-type{display:block;font:800 10px Arial;letter-spacing:1.5px;color:#d99061;text-transform:uppercase;}
+#app-root .console-current h2{font:900 clamp(42px,4vw,68px)/.97 Arial;letter-spacing:-2.6px;margin:20px 0 14px;max-width:430px;position:relative;z-index:1;}
+#app-root .console-current-main p{font-size:13px;line-height:1.65;color:#b6bdb5;position:relative;z-index:1;max-width:300px;}
+#app-root .console-product-mark{position:absolute;right:-55px;bottom:-78px;border:1px solid #515c53;border-radius:50%;width:290px;height:290px;display:grid;place-items:center;opacity:.31;}
+#app-root .console-product-mark:after{content:"";position:absolute;inset:38px;border:1px solid #9eaa9b;border-radius:50%;}
+#app-root .console-product-mark img{width:170px;filter:grayscale(1) brightness(5);}
+#app-root .console-current-info{border-top:1px solid #444742;padding:18px 28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative;z-index:1;}
+#app-root .console-current-info span{display:block;color:#9aa298;font:800 9px Arial;letter-spacing:1px;margin-bottom:7px;}
+#app-root .console-current-info strong{display:block;color:#fff;font-size:12px;line-height:1.35;overflow-wrap:anywhere;}
+#app-root .console-current-foot{padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#171918;position:relative;z-index:1;}
+#app-root .console-current-foot>span{font:800 9px Arial;letter-spacing:1.1px;color:#c5c8c1;}
+#app-root .console-current-foot i{width:6px;height:6px;display:inline-block;background:#e38b53;margin-right:5px;border-radius:50%;}
+#app-root .console-current-foot .button{border-color:#515851;color:#f6f6f1;background:transparent;padding:10px 12px;min-height:35px;font-size:9px;}
+#app-root .console-current-foot .button-orange{background:#f47724;color:#131613;border-color:#f47724;}
+#app-root .console-next{background:#e6e2d9;border:1px solid #d4d0c5;padding:25px 28px 12px;}
+#app-root .console-next .console-label-line{color:#777b71;}
+#app-root .console-next h2{font:900 clamp(30px,3vw,48px)/1.02 Arial;letter-spacing:-1.7px;margin:29px 0 auto;padding-bottom:24px;}
+#app-root .console-next-action{display:grid;grid-template-columns:24px 1fr 31px;gap:12px;border-top:1px solid #c5c4ba;padding:20px 0;align-items:center;}
+#app-root .console-next-action>span{font:800 10px Arial;color:#e36b27;align-self:start;padding-top:2px;}
+#app-root .console-next-action strong{font-size:13px;display:block;margin-bottom:7px;color:#1c1e1b;}
+#app-root .console-next-action small{font-size:11px;line-height:1.6;color:#646963;display:block;max-width:290px;}
+#app-root .console-next-action button{width:31px;height:31px;background:none;border:1px solid #aba99e;border-radius:0;font-size:18px;display:grid;place-items:center;color:#252523;}
+#app-root .console-next-action button:hover{background:#e87d34;color:#fff;border-color:#e87d34;}
+#app-root .console-activity{margin-top:25px;background:#faf9f6;border:1px solid #d8d6d0;}
+#app-root .console-activity-head{padding:27px 29px 22px;display:flex;justify-content:space-between;align-items:end;gap:20px;border-bottom:1px solid #dedbd4;}
+#app-root .console-activity-head span{font:800 9px Arial;letter-spacing:1.2px;color:#e87830;}
+#app-root .console-activity-head h2{font:900 25px Arial;letter-spacing:-.8px;margin:8px 0 0;}
+#app-root .console-activity-head button{background:none;border:0;font:800 10px Arial;letter-spacing:1px;color:#303630;}
+#app-root .console-log-row{display:grid;grid-template-columns:37px minmax(0,1fr) 145px 80px;gap:15px;align-items:center;border-bottom:1px solid #e0dfd9;padding:19px 29px;}
+#app-root .console-log-row:last-child{border:0;}
+#app-root .console-log-index{font:800 10px Arial;color:#acaaa3;}
+#app-root .console-log-title strong{font-size:13px;display:block;}
+#app-root .console-log-title small{font-size:10px;line-height:1.6;display:block;color:#82877e;margin-top:5px;overflow-wrap:anywhere;}
+#app-root .console-log-row time{font-size:11px;color:#71756e;}
+#app-root .console-log-source{border:1px solid #d5d0c7;padding:7px 8px;font:800 9px Arial;text-align:center;letter-spacing:.6px;color:#7b7d75;}
+#app-root .console-log-source.is-real{border-color:#879e89;color:#3c7251;}
+#app-root .console-empty-activity{padding:42px 30px;}
+#app-root .console-empty-activity strong{font-size:17px;}
+#app-root .console-empty-activity p{color:#868981;font-size:12px;max-width:500px;line-height:1.7;}
+#app-root .console-footer-note{display:flex;align-items:start;gap:30px;padding:24px 0 0;}
+#app-root .console-footer-note span{min-width:230px;font:800 9px Arial;letter-spacing:1.1px;color:#e27832;}
+#app-root .console-footer-note p{font-size:11px;color:#787b74;line-height:1.7;max-width:700px;margin:0;}
+/* Account gate: no fake sample data when operating as a real service. */
+#app-root .account-gate{min-height:100vh;background:#ebe8e1;color:#1a1d19;display:flex;flex-direction:column;}
+#app-root .gate-bar{display:flex;justify-content:space-between;align-items:center;padding:27px clamp(25px,5vw,80px);border-bottom:1px solid #c9c6bf;}
+#app-root .gate-brand{background:none;border:0;display:flex;align-items:center;gap:13px;font:900 24px Arial;letter-spacing:-1px;padding:0;}
+#app-root .gate-brand img{width:30px;height:30px;}
+#app-root .gate-brand span{font:800 9px Arial;letter-spacing:1px;color:#969991;margin-left:12px;}
+#app-root .gate-back{background:none;border:0;font:800 10px Arial;letter-spacing:1px;}
+#app-root .gate-center{flex:1;max-width:1200px;width:100%;padding:clamp(55px,10vh,130px) clamp(25px,5vw,80px) 90px;margin:0 auto;}
+#app-root .gate-kicker{font:800 10px Arial;letter-spacing:2px;color:#e56c2a;}
+#app-root .gate-rule{height:1px;background:#bbbcb5;margin:19px 0 34px;}
+#app-root .gate-center h1{font:900 clamp(54px,8.2vw,120px)/.91 Arial;letter-spacing:-.065em;margin:0 0 55px;}
+#app-root .gate-center h1 em{font-style:normal;color:#ea6f2a;}
+#app-root .gate-bottom{display:flex;justify-content:space-between;align-items:end;gap:50px;padding-top:27px;border-top:1px solid #bbbcb5;}
+#app-root .gate-bottom>div:first-child{max-width:440px;}
+#app-root .gate-block-label{font:800 10px Arial;letter-spacing:1.6px;}
+#app-root .gate-bottom p{font-size:14px;line-height:1.7;color:#676b66;}
+#app-root .gate-error{color:#af5435!important;}
+#app-root .gate-actions{display:flex;flex-direction:column;gap:11px;min-width:240px;align-items:stretch;}
+#app-root .gate-wait{background:#232623;color:#f5f1e8;padding:15px 19px;font:800 10px Arial;letter-spacing:1.1px;text-align:center;}
+#app-root .gate-footer{padding:26px clamp(25px,5vw,80px);display:flex;justify-content:space-between;border-top:1px solid #c9c6bf;color:#777c74;font:800 9px Arial;letter-spacing:1px;}
+#app-root .gate-footer a{text-decoration:underline;}
+@media(max-width:1200px){
+ #app-root .console-dashboard-grid{grid-template-columns:1fr;}
+ #app-root .console-next{min-height:410px;}
+ #app-root .console-next h2{margin:23px 0 16px;}
+}
+@media(max-width:840px){
+ #app-root .app-layout{grid-template-columns:1fr;}
+ #app-root .sidebar{width:min(290px,85vw);box-shadow:14px 0 35px #0003;}
+ #app-root .sidebar.open{transform:translateX(0);}
+ #app-root .app-body{padding:34px 22px 40px;}
+ #app-root .app-topbar{padding:0 22px;height:65px;}
+ #app-root .console-page-heading h1{letter-spacing:-2.7px;}
+ #app-root .console-footer-note{flex-direction:column;gap:10px;}
+}
+@media(max-width:570px){
+ #app-root .app-body{padding:30px 15px 35px;}
+ #app-root .app-topbar{padding:0 15px;}
+ #app-root .mode-pill{display:none;}
+ #app-root .topbar-right{gap:8px;}
+ #app-root .console-activity-button{font-size:9px;padding-left:9px;}
+ #app-root .console-page-heading h1{font-size:clamp(35px,10vw,52px);letter-spacing:-2.5px;}
+ #app-root .console-heading-row{font-size:8px;}
+ #app-root .console-statline{grid-template-columns:repeat(3,minmax(0,1fr));}
+ #app-root .console-statline>div{padding:17px 10px 18px;display:block;}
+ #app-root .console-statline span{font-size:8px;line-height:1.6;min-height:37px;display:block;}
+ #app-root .console-statline strong{font-size:30px;display:block;margin-top:7px;}
+ #app-root .console-current .console-label-line{padding:20px;}
+ #app-root .console-current-main{padding:38px 20px;}
+ #app-root .console-current h2{font-size:45px;letter-spacing:-2px;}
+ #app-root .console-current-info{grid-template-columns:1fr 1fr;padding:20px;}
+ #app-root .console-current-foot{flex-wrap:wrap;padding:18px 20px;}
+ #app-root .console-next{padding:21px 19px 9px;min-height:0;}
+ #app-root .console-next h2{font-size:37px;}
+ #app-root .console-activity-head{padding:23px 19px;}
+ #app-root .console-log-row{grid-template-columns:22px minmax(0,1fr) 60px;gap:7px;padding:16px 15px;}
+ #app-root .console-log-row time{font-size:9px;}
+ #app-root .console-log-source{grid-column:2/-1;justify-self:start;font-size:8px;padding:4px 7px;}
+ #app-root .gate-bar{padding:20px 22px;}
+ #app-root .gate-brand{font-size:18px;}
+ #app-root .gate-brand span{display:none;}
+ #app-root .gate-center{padding:70px 23px 50px;}
+ #app-root .gate-center h1{font-size:clamp(49px,12vw,75px);margin-bottom:50px;}
+ #app-root .gate-bottom{flex-direction:column;align-items:stretch;gap:20px;}
+ #app-root .gate-footer{padding:20px 22px;flex-wrap:wrap;gap:12px;line-height:1.6;}
+}
+@media(prefers-reduced-motion:reduce){#app-root *{transition-duration:.01ms!important;animation-duration:.01ms!important;}}
+
+/* Dialogs share the console's squared-off industrial language. */
+.modal-layer .modal{border-radius:4px;box-shadow:0 18px 85px #0003;}
+.modal-layer .modal-header h2{font-family:Arial,Helvetica,sans-serif;letter-spacing:-.7px;}
+.modal-layer .modal-close,.modal-layer .field input,.modal-layer .field select,.modal-layer .field textarea{border-radius:2px;}
+.modal-layer .button{border-radius:2px;}
