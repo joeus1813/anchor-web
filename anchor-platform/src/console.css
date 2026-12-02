@@ -222,3 +222,11 @@
 .modal-layer .modal-header h2{font-family:Arial,Helvetica,sans-serif;letter-spacing:-.7px;}
 .modal-layer .modal-close,.modal-layer .field input,.modal-layer .field select,.modal-layer .field textarea{border-radius:2px;}
 .modal-layer .button{border-radius:2px;}
+
+/* Same brand, task-focused workspace layout. */
+#app-root{--console-ink:var(--brand-ink);--console-accent:var(--brand-orange);--console-paper:var(--brand-paper);--console-muted:var(--brand-muted);--console-line:var(--brand-line);font-family:var(--brand-body)}
+#app-root :is(.page-title,.console-page-heading h1,.console-current h2,.console-next h2,.gate-center h1,.console-brand),.modal-layer .modal-header h2{font-family:var(--brand-display)}
+#app-root :is(.button,.panel,.garage-card,.status-tag),.modal-layer :is(.modal,.button,.modal-close,input,textarea,select){border-radius:var(--brand-radius)}
+#app-root .feature-pending{font-size:12px;color:var(--brand-muted);margin-top:14px}
+#app-root .gate-center h1{overflow-wrap:break-word}
+.modal-layer button:focus-visible,.modal-layer input:focus-visible,.modal-layer a:focus-visible{outline:2px solid var(--brand-orange);outline-offset:3px}

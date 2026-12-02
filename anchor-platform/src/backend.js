@@ -6,6 +6,7 @@
   let client = null;
   let push = null;
   let initialized = false;
+  let recoveryDetected = false;
   const hasConfig = Boolean(cfg.supabaseUrl && cfg.supabaseAnonKey);
   function loadScript(url) {
     return new Promise((resolve, reject) => {
@@ -30,12 +31,13 @@
     client = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
       auth: { autoRefreshToken: true, persistSession: true, detectSessionInUrl: true }
     });
+    client.auth.onAuthStateChange(event => { if(event==='PASSWORD_RECOVERY') recoveryDetected=true; });
     return { enabled: true, configured: true };
   }
   function db() { if (!client) throw new Error('Supabase is not connected'); return client; }
   async function currentUser() {
     const { data, error } = await db().auth.getUser();
-    if (error && error.status !== 400) throw new Error(normalizeError(error));
+    if(error && error.name !== 'AuthSessionMissingError' && error.status !== 400) throw new Error(normalizeError(error));
     return data?.user || null;
   }
   async function signIn(email,password) {
@@ -46,8 +48,10 @@
     const { data,error } = await db().auth.signUp({ email,password });
     if (error) throw new Error(normalizeError(error)); return data;
   }
+  async function requestPasswordReset(email){const {error}=await db().auth.resetPasswordForEmail(email);if(error)throw new Error(normalizeError(error));}
+  async function updatePassword(password){const {error}=await db().auth.updateUser({password});if(error)throw new Error(normalizeError(error));recoveryDetected=false;}
   async function signOut() {
-    await signOutPush().catch(()=>{});
+    recoveryDetected=false;await signOutPush().catch(()=>{});
     const {error}=await db().auth.signOut(); if(error) throw new Error(normalizeError(error));
   }
   async function list(table,order='created_at') {
@@ -127,5 +131,5 @@
     return os.Notifications.permission;
   }
   async function signOutPush() { if(push) await push.logout(); }
-  window.ANCHOR_BACKEND={ config:cfg,hasConfig,init,db:()=>client,currentUser,signIn,signUp,signOut,list,saveDevice,deleteDevice,addEvent,saveReport,saveFeedback,invoke,initPush,requestPush };
+  window.ANCHOR_BACKEND={ config:cfg,hasConfig,init,db:()=>client,currentUser,signIn,signUp,signOut,requestPasswordReset,updatePassword,wasRecovery:()=>recoveryDetected,list,saveDevice,deleteDevice,addEvent,saveReport,saveFeedback,invoke,initPush,requestPush };
 })();

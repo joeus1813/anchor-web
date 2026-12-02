@@ -30,3 +30,16 @@
 @media(max-width:780px){.ed-header{height:70px;padding:0 20px}.ed-nav{display:none}.ed-hero-stage{grid-template-columns:1fr}.ed-hero-text{padding:50px 25px 40px}.ed-hero-text h1{font-size:clamp(72px,14vw,130px);margin:40px 0}.ed-hero-visual{min-height:450px}.ed-device-shell{width:235px;height:340px}.ed-hero-meta span:last-child,.ed-hero-index span:nth-child(2),.ed-section-heading span:last-child{display:none}.ed-intro{grid-template-columns:1fr;padding:85px 25px;gap:35px}.ed-intro h2{font-size:clamp(52px,11vw,90px)}.ed-products-grid{grid-template-columns:1fr}.ed-product{height:520px}.ed-product-text h3{font-size:60px}.ed-radar-art,.ed-location-art{height:250px}.ed-radar-art b{font-size:125px}.ed-report-art{height:245px;top:50px;width:220px;left:calc(50% - 110px)}.ed-process{grid-template-columns:1fr;padding:80px 27px;gap:0}.ed-process-list{padding-top:35px}.ed-mission h2{font-size:clamp(75px,15vw,130px)}.ed-mission-asterisk{font-size:50px}.ed-cta>div{display:block}.ed-cta .ed-pill{margin-top:20px}.ed-footer{grid-template-columns:1fr 1fr}.ed-footer>div:last-child{justify-content:flex-start;grid-column:1 / -1}}
 @media(max-width:480px){.ed-header-cta{font-size:9px!important;padding:10px;gap:5px}.ed-brand{font-size:21px}.ed-brand img{width:23px}.ed-hero-meta{font-size:9px}.ed-hero-stage{min-height:0}.ed-hero-text h1{font-size:clamp(59px,15.5vw,82px);line-height:.87;letter-spacing:-.09em}.ed-hero-bottom p{max-width:100%}.ed-hero-visual{min-height:390px}.ed-device-shell{width:205px;height:290px}.ed-visual-label{font-size:8px}.ed-concept-tag{font-size:8px;left:16px}.ed-intro h2{font-size:clamp(48px,12vw,65px)}.ed-product{padding:23px;height:490px}.ed-product-text h3{font-size:49px}.ed-mission h2{font-size:clamp(60px,15vw,90px)}.ed-mission p{font-size:14px}.ed-cta h2{font-size:clamp(55px,14vw,90px)}.ed-footer{grid-template-columns:1fr}.ed-footer>div:last-child{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){.editorial-site *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Shared ANCHOR design tokens — public site, workspace and legal pages. */
+:root{--brand-ink:#191b1a;--brand-orange:#f47724;--brand-paper:#f3f1ec;--brand-muted:#6f7270;--brand-line:#d9d7d1;--brand-body:'DM Sans',Arial,sans-serif;--brand-display:Manrope,Arial,sans-serif;--brand-radius:4px;--ink:var(--brand-ink);--orange:var(--brand-orange)}
+.editorial-site{--ed-orange:var(--brand-orange);--ed-ink:var(--brand-ink);--ed-paper:var(--brand-paper);--ed-line:var(--brand-line);font-family:var(--brand-body)}
+.editorial-site :is(h1,h2,h3,.ed-brand,.ed-footer-brand){font-family:var(--brand-display)}
+.ed-header-cta,.ed-pill{border-radius:var(--brand-radius)}
+.ed-process h2 span,.ed-nav a:hover{color:var(--brand-orange)}
+.modal-layer,.legal{font-family:var(--brand-body)}
+.auth-link{display:block;margin-top:12px;background:none;border:0;padding:0;text-decoration:underline;color:var(--brand-ink);font-weight:700;font-size:13px;text-align:left}
+.auth-caption a{text-decoration:underline;color:var(--brand-ink)}
+#auth-error{overflow-wrap:anywhere}
+button:disabled{cursor:not-allowed}
+@media(max-width:480px){.ed-hero-text h1{font-size:clamp(44px,12vw,72px);letter-spacing:-.085em}.modal-layer{padding:12px}.modal-layer .form-actions{flex-wrap:wrap}.modal-layer .form-actions .button{white-space:normal}}
