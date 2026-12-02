@@ -1,6 +1,6 @@
 # ANCHOR — Secure Your Ride
 
-> **Deploy-ready pilot application, not a finished commercial anti-theft service.**
+> **Public-facing website and production-gated account UI. Actual account provisioning, hardware telemetry and push delivery require configuration and end-to-end validation.**
 >
 > ANCHOR combines a premium public website, a responsive owner workspace, private scooter records, an optional cloud backend, security-event collection, Apple Find My handoff, printable incident summaries, and opt-in web push notifications. Hardware integration, identity provider provisioning, domain purchase and production testing remain deployment steps.
 
@@ -27,13 +27,14 @@
 
 ## Repository
 
-Dependency-free, accessible HTML/CSS/JavaScript frontend that can deploy without build commands. Data storage can switch between browser-only demo mode and secured Supabase cloud mode.
+Dependency-free HTML/CSS/JavaScript frontend. **Public mode disables the old default sample-data workspace** until Supabase authentication is configured. See `docs/PRODUCTION_SETUP_KO.md` for service activation requirements.
 
 ```text
 index.html                     Public site + mount point
 privacy.html / terms.html      Draft pilot legal notices requiring review
 assets/                       Original provided ANCHOR logo, favicon/app icons
-src/styles.css                 Responsive design system
+src/styles.css                 Existing site styling
+src/console.css                Editorial owner dashboard, responsive account access
 src/app.js                     Dashboard and owner workflows
 src/backend.js                 Supabase + signed OneSignal client integration
 config.js                      PUBLIC ONLY config (empty placeholders)
@@ -62,14 +63,14 @@ No npm installation required. Open a terminal inside this folder:
 python3 -m http.server 8000
 ```
 
-Visit `http://localhost:8000`. Click **Explore live demo**. All demo data stays in this browser's localStorage, not a server. Some PWA and push functionality requires actual HTTPS and a public domain.
+Visit `http://localhost:8000`. The published version is **production-gated**. It will show a sign-in setup notice until Supabase is connected; it will not show fake scooter records. For intentional development-only sandbox testing, change `productionMode` to `false` **locally only**, and never commit that change as an actual security service.
 
 ## Going live
 
 Read **[Korean deployment guide](docs/DEPLOY_KO.md)** carefully. In brief:
 
 1. Create a **public GitHub repository** (e.g. `anchor-web`) on the account that owns the project. Upload the **contents** of this folder, not the ZIP file itself.
-2. Import the GitHub repository into **Vercel** as a static project; leave Framework Preset as Other, Build Command unset, Output Directory unset, Root Directory `./`. Vercel issues an HTTPS URL. `vercel.json` is included.
+2. Deploy via **Cloudflare Workers**, connected to the GitHub repo. Repository root `wrangler.jsonc` defines the static `anchor-platform` asset directory. Keep `.assetsignore` so internal docs and server source are not served as website assets.
 3. Before public account registration, verify project name/trademark and buy/connect a custom domain, then update Auth/OneSignal allowed domains.
 4. Create Supabase project. Run `supabase/migrations/202612010001_init.sql` in SQL Editor (new project only, after review). Configure Supabase Auth email confirmation and official site URL. Add public `supabaseUrl` and publishable/anon key to `config.js`.
 5. Deploy Supabase Edge Functions using CLI. Keep `SUPABASE_SERVICE_ROLE_KEY`, `ONESIGNAL_REST_API_KEY` and `ONESIGNAL_IDENTITY_PRIVATE_KEY` **only in server-side secrets**. Never commit these keys. Validate account deletion and RLS using separate test accounts.
@@ -92,7 +93,7 @@ Apple does **not** expose an AirTag location API to arbitrary third-party websit
 
 ## Required release review
 
-The source includes draft legal text and security design, **not a completed privacy/security certification**. Before inviting real users to store sensitive serial numbers and location-related links, review access policies, consent and retention, verified domain-specific contact information, actual delivery, current supplier terms, hardware safety, and applicable privacy laws. Run staging tests with dummy records only until then.
+The source includes draft legal text and security design, **not a completed privacy/security certification**. Before inviting real users to store sensitive serial numbers and location-related links, review `docs/PRODUCTION_SETUP_KO.md`, verify access policies, consent and retention, verified domain-specific contact information, actual delivery, current supplier terms, hardware safety, and applicable privacy laws. Run staging tests with dummy records only until then.
 
 ## Credits
 
