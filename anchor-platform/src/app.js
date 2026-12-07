@@ -9,7 +9,7 @@ function getDemo(){try{const d=JSON.parse(localStorage.getItem(storageKey));if(d
 let cloudEventsChannel=null;
  const features={push:Boolean(C.oneSignalAppId&&C.pushReady),hardware:Boolean(C.hardwareReady)};
  let recoveryPending=false;
- function syncBrandCTA(){document.querySelectorAll('#site [data-action="open-app"]').forEach(el=>{const t=Array.from(el.childNodes).find(n=>n.nodeType===3);if(t)t.textContent=state.user?'OPEN WORKSPACE ': 'GET STARTED ';});}
+ function syncBrandCTA(){document.querySelectorAll('#site [data-action="open-app"]').forEach(el=>{const t=Array.from(el.childNodes).find(n=>n.nodeType===3);if(t)t.textContent=state.user?'Open workspace ': 'Owner sign in ';});}
 const state={tab:'dashboard',mode:C.productionMode?'locked':'demo',cloudReady:false,cloudError:'',user:null,data:C.productionMode?{devices:[],events:[],reports:[],feedback:[]}:getDemo(),selected:null,mobile:false,reportPreview:null,notificationStatus:'Not configured',submitting:false};
 const root=document.getElementById('app-root'),site=document.getElementById('site'),layer=document.getElementById('modal-layer'),toastRegion=document.getElementById('toast-region');
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

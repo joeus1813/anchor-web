@@ -236,3 +236,8 @@
 #app-root .findmy-card .button-outline:hover,#app-root .findmy-card .button-outline:active{color:#191b1a;background:#f3f1ec;border-color:#f3f1ec}
 #app-root .findmy-card .button-outline:focus-visible{outline:2px solid #f47724;outline-offset:3px}
 #app-root .findmy-card .button{max-width:100%;white-space:normal;text-align:center;min-height:44px}
+
+/* Presentation polish: keep all owner UI headings legible. */
+#app-root :is(.console-page-heading h1,.console-current h2,.console-next h2,.gate-center h1,.page-title){letter-spacing:-.035em;line-height:1.1;overflow-wrap:break-word}
+#app-root .console-brand span{letter-spacing:-.02em}
+@media(max-width:570px){#app-root .console-page-heading h1,#app-root .gate-center h1{font-size:clamp(32px,9vw,49px)}}

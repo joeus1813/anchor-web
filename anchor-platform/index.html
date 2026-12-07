@@ -4,16 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="theme-color" content="#191b1a" />
-  <meta name="description" content="ANCHOR is a scooter security companion for vehicle records, Apple Find My guidance and incident reports. Connected motion alerts are in development." />
+  <meta name="description" content="ANCHOR is a discreet anti-theft module concept designed for scooters and bikes. Explore our early hardware pilot and companion web prototype." />
   <meta property="og:title" content="ANCHOR — Your lock. Smarter security." />
-  <meta property="og:description" content="Keep your lock. Organize your ride's details and prepare for theft. Connected motion alerts are in development." />
+  <meta property="og:description" content="Hidden by design. Built for your ride. Explore our early hardware pilot and companion web prototype." />
   <meta property="og:image" content="/assets/social-card.jpg" />
   <link rel="icon" type="image/png" href="/assets/icon-192.png" />
   <link rel="apple-touch-icon" href="/assets/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="stylesheet" href="/src/styles.css?v=20261202-2" />
-  <link rel="stylesheet" href="/src/console.css?v=20261202-2" />
-  <title>ANCHOR — Smarter scooter security</title>
+  <link rel="stylesheet" href="/src/styles.css?v=20261207-final" />
+  <link rel="stylesheet" href="/src/console.css?v=20261207-final" />
+  <link rel="stylesheet" href="/src/product.css?v=20261207-final" />
+  <title>ANCHOR — Hidden security for your ride</title>
 </head>
 <body>
   <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -47,49 +48,35 @@
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10h.01"/></symbol>
   </svg>
   <div id="toast-region" role="status" aria-live="polite"></div>
-  <div id="site" class="editorial-site">
-    <header class="ed-header">
-      <a href="#home" class="ed-brand" aria-label="Anchor, go to home"><img src="/assets/anchor-mark.png" alt=""/><span>ANCHOR</span></a>
-      <nav class="ed-nav" aria-label="Main navigation"><a href="#product">The product</a><a href="#how-it-works">How it works</a><a href="#mission">Our mission</a></nav>
-      <button class="ed-header-cta" data-action="open-app">OPEN WORKSPACE <svg class="icon"><use href="#i-arrow-right"/></svg></button>
-    </header>
-    <main>
-      <section class="ed-hero" id="home" aria-labelledby="ed-title">
-        <div class="ed-hero-meta"><span>ANCHOR / SYSTEM 001</span><span>MICROMOBILITY SECURITY — CONCEPT IN DEVELOPMENT</span></div>
-        <div class="ed-hero-stage">
-          <div class="ed-hero-text"><span class="ed-kicker"><span class="ed-square"></span> SECURITY FOR WHAT MOVES YOU</span>
-            <h1 id="ed-title">YOUR<br/>LOCK.<br/><span>SMARTER</span><br/><span class="ed-outline">SECURITY.</span></h1>
-            <div class="ed-hero-bottom"><p>Keep the lock you already trust. ANCHOR helps you organize your ride's details and prepare for theft, with connected motion alerts in development.</p><button class="ed-pill ed-pill-orange" data-action="open-app">OPEN WORKSPACE <svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
-          </div>
-          <div class="ed-hero-visual" aria-label="Conceptual Anchor device presentation; not a product photograph">
-            <div class="ed-visual-grid" aria-hidden="true"></div>
-            <span class="ed-visual-label ed-top-left">A / 001<br/>DEVELOPMENT SERIES</span>
-            <span class="ed-visual-label ed-top-right">DESIGNED FOR<br/>EVERYDAY RIDERS</span>
-            <div class="ed-device-scene" aria-hidden="true"><div class="ed-device-halo"></div><div class="ed-device-shell"><div class="ed-device-ridge"></div><img src="/assets/anchor-mark.png" alt=""/><div class="ed-device-led"></div><span>ANCHOR / CONCEPT 001</span></div><div class="ed-device-shadow"></div></div>
-            <span class="ed-concept-tag">CONCEPT VISUAL — NOT FINAL HARDWARE</span>
-            <span class="ed-visual-label ed-bottom-right">BUILD / TEST / IMPROVE<br/>ATLANTA, GEORGIA</span>
-          </div>
-        </div>
-        <div class="ed-hero-index"><span>01 — 05</span><span>BUILT TO MOVE. BUILT TO MATTER.</span><a href="#product">DISCOVER THE SYSTEM ↓</a></div>
+  <div id="site" class="product-site">
+    <header class="p-header"><a class="p-brand" href="#home" aria-label="ANCHOR home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><nav aria-label="Main navigation"><a href="#product">Product</a><a href="#pilot">Pilot results</a><a href="#faq">FAQ</a></nav><button class="p-button p-secondary" type="button" data-action="open-app">Owner sign in <svg class="icon"><use href="#i-arrow-right"/></svg></button></header>
+    <main id="home">
+      <section class="p-hero p-wrap" aria-labelledby="ed-title">
+        <div class="p-hero-copy"><span class="p-eyebrow"><i></i> Built for scooters and bikes</span><h1 id="ed-title">Hidden by design.<br/><span>Built for your ride.</span></h1><p>A discreet anti-theft module designed to fit inside your vehicle's frame. Keep your existing lock and add another layer of security.</p><div class="p-actions"><a class="p-button p-primary" href="#product">Explore the product <svg class="icon"><use href="#i-arrow-right"/></svg></a><a class="p-button p-secondary" href="/prototype.html">Try the prototype</a></div><small class="p-status"><i></i> Early hardware pilot &middot; Not yet for sale</small></div>
+        <figure class="p-hero-art"><img src="/assets/frame-concept.svg" alt="Illustrative bicycle and scooter silhouettes with orange indicators representing the internal security module concept"/><figcaption>Internal installation concept &middot; Not final hardware</figcaption></figure>
       </section>
-      <section id="product" class="ed-intro"><span class="ed-section-kicker">01 / THE IDEA</span><div><h2>THE LOCK IS<br/><em>ONLY THE START.</em></h2><p>A physical lock is the first line of defense. But when something happens, what comes next? ANCHOR keeps vehicle records, Apple Find My guidance, and incident reports in one workspace.</p></div></section>
-      <section class="ed-products" id="system" aria-label="Three pillars of Anchor"><div class="ed-section-heading"><span>02 / THE SYSTEM</span><span>THREE PARTS. ONE CLEAR PURPOSE.</span></div>
-        <div class="ed-products-grid">
-          <article class="ed-product ed-product-dark"><div class="ed-product-top"><span>01 / DETECT</span><span class="ed-cross">+</span></div><div class="ed-radar-art" aria-hidden="true"><span></span><span></span><span></span><b>A</b></div><div class="ed-product-text"><h3>DON'T JUST<br/>LOCK IT.</h3><p>Our motion-sensitive module is being developed to sound a local alarm. Remote alerts are not available yet.</p><span class="ed-product-status">HARDWARE PROTOTYPE</span></div></article>
-          <article class="ed-product ed-product-orange"><div class="ed-product-top"><span>02 / LOCATE</span><span class="ed-cross">↗</span></div><div class="ed-location-art" aria-hidden="true"><div class="ed-location-line"></div><div class="ed-location-pin"></div><span>FIND YOUR RIDE</span></div><div class="ed-product-text"><h3>KNOW WHERE<br/>TO LOOK.</h3><p>Already use an AirTag? Keep finding it through Apple's Find My app. ANCHOR does not receive AirTag location data.</p><span class="ed-product-status">APPLE FIND MY HANDOFF</span></div></article>
-          <article class="ed-product ed-product-cream"><div class="ed-product-top"><span>03 / RESPOND</span><span class="ed-cross">↗</span></div><div class="ed-report-art" aria-hidden="true"><span>INCIDENT / 001</span><b>ANCHOR</b><i></i><i></i><i></i><span>READY WHEN NEEDED.</span></div><div class="ed-product-text"><h3>BE READY<br/>TO RESPOND.</h3><p>Keep your scooter details, serial number, and report-ready information organized. Police systems are not connected.</p><span class="ed-product-status">OWNER WORKSPACE</span></div></article>
+      <section class="p-strip" aria-label="Key product benefits"><div class="p-wrap p-strip-inner"><span><svg class="icon"><use href="#i-shield"/></svg> Discreet installation</span><span><svg class="icon"><use href="#i-activity"/></svg> Motion sensing</span><span><svg class="icon"><use href="#i-lock"/></svg> Keep your existing lock</span></div></section>
+      <section class="p-wrap p-section" id="product"><div class="p-section-intro"><span class="p-eyebrow">The product</span><h2>More than a lock.</h2><p>One compact security concept, three ways to help you stay prepared.</p></div>
+        <div class="p-feature-grid">
+          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-activity"/></svg></div><span class="p-mini">01 / Detect</span><h3>Know when it moves.</h3><p>A motion-sensitive alarm provides an audible warning at the vehicle.</p><span class="p-chip">Hardware pilot</span></article>
+          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-map-pin"/></svg></div><span class="p-mini">02 / Locate</span><h3>Find your ride.</h3><p>Use a compatible, separately owned AirTag with Apple's Find My app.</p><span class="p-chip">Separate Apple service</span></article>
+          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-file"/></svg></div><span class="p-mini">03 / Respond</span><h3>Be ready to act.</h3><p>Save vehicle details and prepare incident reports in your private workspace.</p><span class="p-chip">Web prototype</span></article>
         </div>
       </section>
-      <section id="how-it-works" class="ed-process" aria-labelledby="ed-process-title"><div class="ed-process-heading"><span class="ed-section-kicker">03 / HOW IT WORKS</span><h2 id="ed-process-title">PARK.<br/>PROTECT.<br/><span>PREPARE.</span></h2></div><div class="ed-process-list"><div><span>01</span><strong>Register your ride</strong><p>Save the essentials before you need them.</p></div><div><span>02</span><strong>Set your security status</strong><p>Save your security preference. Connected hardware is still in development.</p></div><div><span>03</span><strong>Check what happened</strong><p>Review recorded activity and locate your AirTag in Apple Find My.</p></div><div><span>04</span><strong>Build a clear incident report</strong><p>Prepare the details you can share with authorities.</p></div><button class="ed-pill ed-pill-outline" data-action="open-app">OPEN WORKSPACE <svg class="icon"><use href="#i-arrow-right"/></svg></button></div></section>
-      <section id="mission" class="ed-mission"><div class="ed-mission-head"><span>04 / THE MISSION</span><span>BUILT AT GEORGIA TECH</span></div><div class="ed-mission-body"><span class="ed-mission-asterisk" aria-hidden="true">✳</span><h2>LESS PANIC.<br/><em>MORE PLAN.</em></h2><p>We are a student-led team building a more practical security experience for electric scooters and bikes. The product is in active development. We're testing practical tools that help riders prepare for theft and respond with confidence.</p></div></section>
-      <section class="ed-cta" id="pilot"><span class="ed-section-kicker">05 / EXPERIENCE IT</span><h2>IT STARTS<br/>WITH YOUR RIDE.</h2><div><p>Create a private vehicle record, review activity, and organize incident details in one place. Create an account to get started with our pilot.</p><button class="ed-pill ed-pill-black" data-action="open-app">OPEN WORKSPACE <svg class="icon"><use href="#i-arrow-right"/></svg></button></div><small>WEB PLATFORM / CONNECTED-HARDWARE SERVICES UNDER DEVELOPMENT</small></section>
-    </main>
-    <footer class="ed-footer"><div class="ed-footer-brand"><img src="/assets/anchor-mark.png" alt=""/> ANCHOR</div><p>YOUR LOCK. SMARTER SECURITY.<br/>A student-built security concept in development.</p><div><a href="/privacy.html">PRIVACY</a><a href="/terms.html">TERMS</a><span>© <span id="year"></span> ANCHOR</span></div></footer>
+      <section class="p-hidden-section" id="how-it-works"><div class="p-wrap p-hidden-grid"><div><span class="p-eyebrow">Designed to stay out of sight</span><h2>Protection that fits into your ride.</h2><p>Our goal is an internal module that uses existing frame or compartment space, without replacing your lock or compromising your vehicle's structure.</p></div><div class="p-next"><span class="p-mini">Next development milestone</span><h3>Connected alerts.</h3><p>We are working toward motion events that reach the ANCHOR Workspace and your phone. Remote notifications and internal wireless performance still need validation.</p><a href="/prototype.html" class="p-text-link">Explore the simulated experience <svg class="icon"><use href="#i-arrow-right"/></svg></a></div></div></section>
+      <section id="pilot" class="p-wrap p-section"><div class="p-section-intro"><span class="p-eyebrow">Early pilot results</span><h2>Tested with real riders.</h2><p>Two hardware MVPs, two participants, two days of feedback.</p></div>
+        <div class="p-pilot-grid"><article class="p-metric"><strong>4.5<span>/5</span></strong><p>Movement detection &amp; audible alarm</p></article><article class="p-metric"><strong>5.0<span>/5</span></strong><p>Apple Find My tracking</p></article><article class="p-metric"><strong>$50–99</strong><p>Reported willingness to pay</p></article></div>
+        <div class="p-pilot-note"><p><strong>Both participants</strong> reported feeling more secure and said they would choose ANCHOR over an AirTag-only setup.</p><p>Feedback is preliminary (n=2). The trial used Apple Find My separately; the web platform's connected-hardware workflow was not tested. Reported willingness to pay is not a confirmed retail price.</p></div>
+        <details class="p-detail"><summary>What we learned from the pilot</summary><div class="p-learn-grid"><div><strong>Sensitivity</strong><p>One unintended alarm; refine movement sensitivity.</p></div><div><strong>Physical design</strong><p>Improve the removal loop for easier device retrieval.</p></div><div><strong>Onboarding</strong><p>Develop clearer installation and setup instructions.</p></div><div><strong>Alarm quality</strong><p>Refine the tone while retaining volume.</p></div></div></details>
+      </section>
+      <section id="faq" class="p-wrap p-section p-faq"><div><span class="p-eyebrow">Questions</span><h2>Good to know.</h2></div><div><details><summary>Can I buy ANCHOR now?</summary><p>Not yet. ANCHOR is an early-stage product undergoing pilot testing. Pricing, compatibility and availability have not been finalized.</p></details><details><summary>Do I need to replace my lock?</summary><p>No. ANCHOR is designed to supplement your existing physical lock, not replace it or guarantee theft prevention.</p></details><details><summary>Does it fit every scooter or bike?</summary><p>Compatibility is still being tested. Installation must use suitable existing space and must not compromise vehicle safety or structure.</p></details><details><summary>Can I track my ride inside ANCHOR?</summary><p>Not currently. Apple Find My is a separate service; ANCHOR does not receive AirTag coordinates and is not affiliated with Apple.</p></details><details><summary>Are remote motion alerts available?</summary><p>The physical alarm has been piloted. Remote hardware-to-web and phone notifications are still in development. The interactive prototype shows a clearly labeled simulation.</p></details></div></section>
+      <section class="p-final"><div class="p-wrap p-final-inner"><div><span class="p-eyebrow">ANCHOR / Early access prototype</span><h2>Your lock.<br/>Smarter security.</h2><p>Explore the experience today. No purchase required.</p></div><div class="p-actions"><a class="p-button p-primary" href="/prototype.html">Try the prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a><button class="p-button p-light" type="button" data-action="open-app">Owner sign in</button></div></div></section>
+    </main><footer class="p-footer"><div class="p-wrap"><a class="p-brand" href="#home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><span>Student-led project at Georgia Tech &middot; &copy; <span id="year">2026</span> ANCHOR</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div></footer>
   </div>
   <div id="app-root" class="hidden"></div>
   <div id="modal-layer" class="modal-layer hidden" role="presentation"></div>
-  <script src="/config.js?v=20261202-2"></script>
-  <script src="/src/backend.js?v=20261202-2"></script>
-  <script src="/src/app.js?v=20261202-2"></script>
+  <script src="/config.js?v=20261207-final"></script>
+  <script src="/src/backend.js?v=20261207-final"></script>
+  <script src="/src/app.js?v=20261207-final"></script>
 </body>
 </html>
