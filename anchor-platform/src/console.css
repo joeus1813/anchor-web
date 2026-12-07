@@ -241,3 +241,6 @@
 #app-root :is(.console-page-heading h1,.console-current h2,.console-next h2,.gate-center h1,.page-title){letter-spacing:-.035em;line-height:1.1;overflow-wrap:break-word}
 #app-root .console-brand span{letter-spacing:-.02em}
 @media(max-width:570px){#app-root .console-page-heading h1,#app-root .gate-center h1{font-size:clamp(32px,9vw,49px)}}
+
+/* Keep the external location handoff distinct from ANCHOR tracking. */
+#app-root .findmy-card .findmy-handoff-note{margin-top:15px;font-size:12px;line-height:1.55;color:#d6dbd3;max-width:540px}
