@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" role="img" aria-labelledby="title desc">
+<title id="title">ANCHOR Module design study</title><desc id="desc">Illustration of a slim, charcoal enclosure with a subtle orange detail and ANCHOR wordmark. The shape is conceptual and not a photograph of the field-tested unit.</desc>
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eeece6"/><stop offset="1" stop-color="#d9d7d0"/></linearGradient>
+<linearGradient id="top" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#454943"/><stop offset=".35" stop-color="#2a2e29"/><stop offset="1" stop-color="#20231f"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2d312b"/><stop offset="1" stop-color="#111410"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2=".3"><stop stop-color="#737970"/><stop offset="1" stop-color="#41473f"/></linearGradient>
+<filter id="shadow" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="27"/></filter>
+<filter id="soft" x="-25%" y="-40%" width="150%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<path fill="url(#paper)" d="M0 0h900v790H0z"/>
+<ellipse cx="478" cy="478" rx="310" ry="82" fill="#46483e" opacity=".17" filter="url(#shadow)" transform="rotate(-23 478 478)"/>
+<g transform="translate(448 373) rotate(-27)">
+  <rect x="-291" y="-67" width="582" height="164" rx="46" fill="#161a15" opacity=".25" filter="url(#soft)" transform="translate(6 18)"/>
+  <rect x="-282" y="-65" width="564" height="174" rx="44" fill="url(#side)"/>
+  <path d="M-280 18v45q0 44 44 44h472q44 0 44-44V19" fill="none" stroke="#10130f" stroke-width="3"/>
+  <rect x="-282" y="-88" width="564" height="166" rx="44" fill="url(#top)" stroke="#282c27" stroke-width="2"/>
+  <rect x="-277" y="-83" width="554" height="156" rx="39" fill="none" stroke="url(#edge)" stroke-opacity=".78" stroke-width="1.5"/>
+  <path d="M-245-87v164M245-87v164" stroke="#151815" stroke-width="1.5" opacity=".7"/>
+  <rect x="-246" y="-36" width="5" height="65" rx="2.5" fill="#ed772c"/>
+  <g fill="#151914" opacity=".95"><rect x="193" y="-21" width="27" height="3" rx="1.5"/><rect x="193" y="-13" width="27" height="3" rx="1.5"/><rect x="193" y="-5" width="27" height="3" rx="1.5"/><rect x="193" y="3" width="27" height="3" rx="1.5"/><rect x="193" y="11" width="27" height="3" rx="1.5"/></g>
+  <text x="-191" y="8" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="4" fill="#dedfd8">ANCHOR</text>
+  <text x="-189" y="30" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.4" fill="#a9afa3">MODULE / CONCEPT</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif"><path d="M52 57h35" stroke="#d06524" stroke-width="3"/><text x="52" y="84" fill="#373d34" font-size="15" font-weight="700" letter-spacing="1.1">ANCHOR MODULE</text><text x="52" y="106" fill="#565c52" font-size="12">Industrial design study</text><path d="M52 712h796" stroke="#b8b9af" stroke-width="1"/><text x="52" y="743" fill="#41473d" font-size="12" letter-spacing=".8">CONCEPT ILLUSTRATION</text><text x="848" y="743" text-anchor="end" fill="#41473d" font-size="12" letter-spacing=".8">NOT TO SCALE</text></g>
+</svg>

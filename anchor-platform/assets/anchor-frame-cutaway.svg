@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img" aria-labelledby="title desc">
+<title id="title">Internal installation concept</title><desc id="desc">Two conceptual drawings showing a module inside a bicycle frame and scooter compartment. Illustrative, not an installation instruction.</desc>
+<defs><linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6b7468"/><stop offset=".5" stop-color="#454d43"/><stop offset="1" stop-color="#2d352c"/></linearGradient></defs>
+<path fill="#202420" d="M0 0h1000v640H0z"/><g stroke="#50594e" stroke-width="1" fill="none"><path d="M26 33h948v574H26zM26 323h948"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#6d776a" stroke-width="2.5"><circle cx="214" cy="211" r="84"/><circle cx="676" cy="211" r="84"/><path d="M130 211h168M214 127v168M592 211h168M676 127v168"/></g>
+  <g stroke="#859081" stroke-width="9"><path d="M214 211l117-131 83 131-200 0M331 80h233l-150 131 262 0L564 80l25-36M564 80l112 131M331 80l-13-25M291 52h62M580 44h53l23 17"/></g>
+  <path d="M348 91h193" stroke="#202420" stroke-width="12"/><path d="M348 83h193" stroke="#859081" stroke-width="2"/><path d="M348 100h193" stroke="#859081" stroke-width="2"/>
+  <rect x="389" y="86" width="103" height="12" rx="4" fill="#f47724" stroke="none"/>
+  <path d="M447 84V38h293" stroke="#e9a06e" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <g stroke="#778072" stroke-width="3"><circle cx="233" cy="541" r="56"/><circle cx="727" cy="541" r="56"/></g>
+  <path d="M233 541l48-45h376l37 10 33 35M727 541l-42-151-12-28h75M685 390l-37 106" stroke="#859081" stroke-width="11"/>
+  <rect x="285" y="498" width="363" height="40" rx="8" stroke="#859081" stroke-width="2" fill="url(#tube)"/>
+  <rect x="369" y="508" width="122" height="20" rx="5" fill="#f47724" stroke="none"/>
+  <path d="M430 508v-90h312" stroke="#e9a06e" stroke-width="1.5" stroke-dasharray="4 5"/>
+</g><g font-family="Arial,Helvetica,sans-serif" fill="#d7dbd2"><text x="48" y="60" font-size="12" font-weight="700" letter-spacing="1.1">01 / BICYCLE</text><text x="751" y="35" fill="#f5aa78" font-size="12" font-weight="700">INTERNAL MODULE</text><text x="751" y="53" font-size="11">Frame concept</text><text x="48" y="354" font-size="12" font-weight="700" letter-spacing="1.1">02 / SCOOTER</text><text x="751" y="414" fill="#f5aa78" font-size="12" font-weight="700">INTERNAL MODULE</text><text x="751" y="432" font-size="11">Compartment concept</text></g></svg>

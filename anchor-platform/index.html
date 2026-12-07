@@ -11,10 +11,10 @@
   <link rel="icon" type="image/png" href="/assets/icon-192.png" />
   <link rel="apple-touch-icon" href="/assets/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="stylesheet" href="/src/styles.css?v=20261207-final" />
-  <link rel="stylesheet" href="/src/console.css?v=20261207-final" />
-  <link rel="stylesheet" href="/src/product.css?v=20261207-final" />
-  <title>ANCHOR — Hidden security for your ride</title>
+  <link rel="stylesheet" href="/src/styles.css?v=20261207-product" />
+  <link rel="stylesheet" href="/src/console.css?v=20261207-product" />
+  <link rel="stylesheet" href="/src/product.css?v=20261207-product" />
+  <title>ANCHOR Module — Hidden anti-theft alarm for bikes and scooters</title>
 </head>
 <body>
   <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -48,35 +48,72 @@
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10h.01"/></symbol>
   </svg>
   <div id="toast-region" role="status" aria-live="polite"></div>
-  <div id="site" class="product-site">
-    <header class="p-header"><a class="p-brand" href="#home" aria-label="ANCHOR home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><nav aria-label="Main navigation"><a href="#product">Product</a><a href="#pilot">Pilot results</a><a href="#faq">FAQ</a></nav><button class="p-button p-secondary" type="button" data-action="open-app">Owner sign in <svg class="icon"><use href="#i-arrow-right"/></svg></button></header>
+  <div id="site" class="product-site hardware-home">
+    <header class="p-header">
+      <a class="p-brand" href="#home" aria-label="ANCHOR home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a>
+      <nav aria-label="Main navigation"><a href="#product">The module</a><a href="#pilot">Field testing</a><a href="#faq">FAQ</a></nav>
+      <button class="p-button p-secondary h-owner" type="button" data-action="open-app">Owner sign in <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+    </header>
     <main id="home">
-      <section class="p-hero p-wrap" aria-labelledby="ed-title">
-        <div class="p-hero-copy"><span class="p-eyebrow"><i></i> Built for scooters and bikes</span><h1 id="ed-title">Hidden by design.<br/><span>Built for your ride.</span></h1><p>A discreet anti-theft module designed to fit inside your vehicle's frame. Keep your existing lock and add another layer of security.</p><div class="p-actions"><a class="p-button p-primary" href="#product">Explore the product <svg class="icon"><use href="#i-arrow-right"/></svg></a><a class="p-button p-secondary" href="/prototype.html">Try the prototype</a></div><small class="p-status"><i></i> Early hardware pilot &middot; Not yet for sale</small></div>
-        <figure class="p-hero-art"><img src="/assets/frame-concept.svg" alt="Illustrative bicycle and scooter silhouettes with orange indicators representing the internal security module concept"/><figcaption>Internal installation concept &middot; Not final hardware</figcaption></figure>
-      </section>
-      <section class="p-strip" aria-label="Key product benefits"><div class="p-wrap p-strip-inner"><span><svg class="icon"><use href="#i-shield"/></svg> Discreet installation</span><span><svg class="icon"><use href="#i-activity"/></svg> Motion sensing</span><span><svg class="icon"><use href="#i-lock"/></svg> Keep your existing lock</span></div></section>
-      <section class="p-wrap p-section" id="product"><div class="p-section-intro"><span class="p-eyebrow">The product</span><h2>More than a lock.</h2><p>One compact security concept, three ways to help you stay prepared.</p></div>
-        <div class="p-feature-grid">
-          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-activity"/></svg></div><span class="p-mini">01 / Detect</span><h3>Know when it moves.</h3><p>A motion-sensitive alarm provides an audible warning at the vehicle.</p><span class="p-chip">Hardware pilot</span></article>
-          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-map-pin"/></svg></div><span class="p-mini">02 / Locate</span><h3>Find your ride.</h3><p>Use a compatible, separately owned AirTag with Apple's Find My app.</p><span class="p-chip">Separate Apple service</span></article>
-          <article class="p-feature"><div class="p-feature-icon"><svg class="icon"><use href="#i-file"/></svg></div><span class="p-mini">03 / Respond</span><h3>Be ready to act.</h3><p>Save vehicle details and prepare incident reports in your private workspace.</p><span class="p-chip">Web prototype</span></article>
+      <section class="h-hero p-wrap" aria-labelledby="ed-title">
+        <figure class="h-product-photo">
+          <img src="/assets/anchor-module-concept.svg" alt="Illustration of a compact black ANCHOR motion alarm module, designed to be concealed inside a scooter or bicycle frame." width="900" height="790" fetchpriority="high"/>
+          <figcaption>Product design concept &mdash; not final hardware</figcaption>
+        </figure>
+        <div class="h-hero-copy">
+          <p class="h-product-name">ANCHOR Module</p>
+          <h1 id="ed-title">A hidden anti-theft alarm for bikes and scooters.</h1>
+          <p class="h-lead">Designed to sit inside your frame and sound an alarm when your ride is disturbed. Keep the lock you already use.</p>
+          <div class="h-specs"><span>Internal installation</span><span>Motion detection</span><span>Audible alarm</span></div>
+          <a class="p-button p-primary h-main-cta" href="/prototype.html">Try the prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a>
+          <p class="h-availability">Prototype in field testing. Not yet available for purchase.</p>
         </div>
       </section>
-      <section class="p-hidden-section" id="how-it-works"><div class="p-wrap p-hidden-grid"><div><span class="p-eyebrow">Designed to stay out of sight</span><h2>Protection that fits into your ride.</h2><p>Our goal is an internal module that uses existing frame or compartment space, without replacing your lock or compromising your vehicle's structure.</p></div><div class="p-next"><span class="p-mini">Next development milestone</span><h3>Connected alerts.</h3><p>We are working toward motion events that reach the ANCHOR Workspace and your phone. Remote notifications and internal wireless performance still need validation.</p><a href="/prototype.html" class="p-text-link">Explore the simulated experience <svg class="icon"><use href="#i-arrow-right"/></svg></a></div></div></section>
-      <section id="pilot" class="p-wrap p-section"><div class="p-section-intro"><span class="p-eyebrow">Early pilot results</span><h2>Tested with real riders.</h2><p>Two hardware MVPs, two participants, two days of feedback.</p></div>
-        <div class="p-pilot-grid"><article class="p-metric"><strong>4.5<span>/5</span></strong><p>Movement detection &amp; audible alarm</p></article><article class="p-metric"><strong>5.0<span>/5</span></strong><p>Apple Find My tracking</p></article><article class="p-metric"><strong>$50–99</strong><p>Reported willingness to pay</p></article></div>
-        <div class="p-pilot-note"><p><strong>Both participants</strong> reported feeling more secure and said they would choose ANCHOR over an AirTag-only setup.</p><p>Feedback is preliminary (n=2). The trial used Apple Find My separately; the web platform's connected-hardware workflow was not tested. Reported willingness to pay is not a confirmed retail price.</p></div>
-        <details class="p-detail"><summary>What we learned from the pilot</summary><div class="p-learn-grid"><div><strong>Sensitivity</strong><p>One unintended alarm; refine movement sensitivity.</p></div><div><strong>Physical design</strong><p>Improve the removal loop for easier device retrieval.</p></div><div><strong>Onboarding</strong><p>Develop clearer installation and setup instructions.</p></div><div><strong>Alarm quality</strong><p>Refine the tone while retaining volume.</p></div></div></details>
+      <section id="product" class="h-install" aria-labelledby="install-title">
+        <div class="p-wrap h-install-grid">
+          <div class="h-install-copy"><p class="h-overline">Inside the frame</p><h2 id="install-title">Out of sight.<br/>Not out of mind.</h2><p>Unlike an external alarm, ANCHOR is being designed for a compatible internal frame space or existing compartment, where the module is less visible.</p><p class="h-small">Final fit, battery life and alarm performance inside different frames still require testing.</p></div>
+          <figure class="h-install-figure"><img src="/assets/anchor-frame-cutaway.svg" alt="Conceptual cutaway of a bicycle frame and scooter deck showing the module located within an existing internal space." width="1000" height="640" loading="lazy"/><figcaption>Illustrative placement only. Compatibility varies by vehicle.</figcaption></figure>
+        </div>
       </section>
-      <section id="faq" class="p-wrap p-section p-faq"><div><span class="p-eyebrow">Questions</span><h2>Good to know.</h2></div><div><details><summary>Can I buy ANCHOR now?</summary><p>Not yet. ANCHOR is an early-stage product undergoing pilot testing. Pricing, compatibility and availability have not been finalized.</p></details><details><summary>Do I need to replace my lock?</summary><p>No. ANCHOR is designed to supplement your existing physical lock, not replace it or guarantee theft prevention.</p></details><details><summary>Does it fit every scooter or bike?</summary><p>Compatibility is still being tested. Installation must use suitable existing space and must not compromise vehicle safety or structure.</p></details><details><summary>Can I track my ride inside ANCHOR?</summary><p>Not currently. Apple Find My is a separate service; ANCHOR does not receive AirTag coordinates and is not affiliated with Apple.</p></details><details><summary>Are remote motion alerts available?</summary><p>The physical alarm has been piloted. Remote hardware-to-web and phone notifications are still in development. The interactive prototype shows a clearly labeled simulation.</p></details></div></section>
-      <section class="p-final"><div class="p-wrap p-final-inner"><div><span class="p-eyebrow">ANCHOR / Early access prototype</span><h2>Your lock.<br/>Smarter security.</h2><p>Explore the experience today. No purchase required.</p></div><div class="p-actions"><a class="p-button p-primary" href="/prototype.html">Try the prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a><button class="p-button p-light" type="button" data-action="open-app">Owner sign in</button></div></div></section>
-    </main><footer class="p-footer"><div class="p-wrap"><a class="p-brand" href="#home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><span>Student-led project at Georgia Tech &middot; &copy; <span id="year">2026</span> ANCHOR</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div></footer>
+      <section id="how-it-works" class="p-wrap h-system" aria-labelledby="system-title">
+        <div class="h-section-head"><h2 id="system-title">One module. More peace of mind.</h2><p>Keep your lock. Add motion sensing and a local alarm. Use the companion workspace to stay organized.</p></div>
+        <div class="h-system-grid">
+          <article><span class="h-number">01</span><h3>Detect movement</h3><p>The hardware prototype senses motion and sounds an audible alarm.</p><small>Hardware pilot</small></article>
+          <article><span class="h-number">02</span><h3>Find your ride</h3><p>Use your own AirTag with Apple Find My for separate location tracking.</p><small>AirTag sold separately</small></article>
+          <article><span class="h-number">03</span><h3>Respond</h3><p>Save your vehicle details and prepare an incident report in ANCHOR Workspace.</p><small>Web prototype</small></article>
+        </div>
+        <div class="h-connected"><strong>Coming next: remote motion alerts.</strong><span>Hardware-to-web connectivity and phone notifications are still in development.</span><a href="/prototype.html">See the simulated workflow <svg class="icon"><use href="#i-arrow-right"/></svg></a></div>
+      </section>
+      <section id="pilot" class="h-field">
+        <div class="p-wrap">
+          <div class="h-field-top"><div><p class="h-overline">Field testing / Early pilot</p><h2>Two riders.<br/>Two days.</h2></div><p>Two hardware MVPs were tested by potential customers. Both reported feeling more secure and said they would choose ANCHOR over an AirTag-only setup.</p></div>
+          <div class="h-field-stats">
+            <div><strong>4.5<span>/5</span></strong><p>Movement detection &amp; audible alarm</p></div>
+            <div><strong>5.0<span>/5</span></strong><p>Apple Find My tracking</p></div>
+            <div><strong>$50–99</strong><p>Reported willingness to pay</p></div>
+          </div>
+          <p class="h-field-note">Preliminary self-reported feedback, n=2. Apple Find My was used separately; connected web features were not tested. The reported price range is not an announced retail price.</p>
+          <details><summary>What we're improving after the pilot</summary><p>Movement sensitivity after one unintended alarm; easier device retrieval; clearer setup instructions; alarm tone while retaining volume.</p></details>
+        </div>
+      </section>
+      <section id="faq" class="p-wrap p-section p-faq h-faq">
+        <div><h2>Questions about ANCHOR.</h2></div>
+        <div>
+          <details><summary>Can I buy ANCHOR now?</summary><p>Not yet. The hardware is in early pilot testing. Final pricing, compatibility and availability have not been announced.</p></details>
+          <details><summary>Do I need to replace my lock?</summary><p>No. ANCHOR is designed to supplement your existing physical lock, not replace it or guarantee theft prevention.</p></details>
+          <details><summary>Will it fit my bike or scooter?</summary><p>Compatibility is still being tested. Installation must use suitable existing space without compromising vehicle safety or structure.</p></details>
+          <details><summary>Can I track my ride inside ANCHOR?</summary><p>Not currently. Apple Find My is a separate Apple service. ANCHOR does not receive AirTag coordinates and is not affiliated with Apple.</p></details>
+          <details><summary>Can ANCHOR send motion alerts to my phone?</summary><p>The hardware alarm has been piloted. Remote hardware-to-web and phone notifications are still in development. Our interactive prototype illustrates the intended experience with simulated events.</p></details>
+        </div>
+      </section>
+      <section class="h-final"><div class="p-wrap h-final-inner"><div><p class="h-overline">ANCHOR Workspace</p><h2>See how it works.</h2><p>Explore the intended owner experience without creating an account.</p></div><a class="p-button p-primary" href="/prototype.html">Launch prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a></div></section>
+    </main>
+    <footer class="p-footer"><div class="p-wrap"><a class="p-brand" href="#home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><span>Student-led project at Georgia Tech &middot; &copy; <span id="year">2026</span> ANCHOR</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div></footer>
   </div>
   <div id="app-root" class="hidden"></div>
   <div id="modal-layer" class="modal-layer hidden" role="presentation"></div>
-  <script src="/config.js?v=20261207-final"></script>
-  <script src="/src/backend.js?v=20261207-final"></script>
-  <script src="/src/app.js?v=20261207-final"></script>
+  <script src="/config.js?v=20261207-product"></script>
+  <script src="/src/backend.js?v=20261207-product"></script>
+  <script src="/src/app.js?v=20261207-product"></script>
 </body>
 </html>
