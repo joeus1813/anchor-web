@@ -11,10 +11,10 @@
   <link rel="icon" type="image/png" href="/assets/icon-192.png" />
   <link rel="apple-touch-icon" href="/assets/icon-192.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="stylesheet" href="/src/styles.css?v=20261207-product" />
-  <link rel="stylesheet" href="/src/console.css?v=20261207-product" />
-  <link rel="stylesheet" href="/src/product.css?v=20261207-product" />
-  <title>ANCHOR Module — Hidden anti-theft alarm for bikes and scooters</title>
+  <link rel="stylesheet" href="/src/styles.css?v=20261207-anchor" />
+  <link rel="stylesheet" href="/src/console.css?v=20261207-anchor" />
+  <link rel="stylesheet" href="/src/product.css?v=20261207-anchor" />
+  <title>ANCHOR — Your lock. Smarter security.</title>
 </head>
 <body>
   <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -48,41 +48,32 @@
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10h.01"/></symbol>
   </svg>
   <div id="toast-region" role="status" aria-live="polite"></div>
-  <div id="site" class="product-site hardware-home">
-    <header class="p-header">
-      <a class="p-brand" href="#home" aria-label="ANCHOR home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a>
-      <nav aria-label="Main navigation"><a href="#product">The module</a><a href="#pilot">Field testing</a><a href="#faq">FAQ</a></nav>
-      <button class="p-button p-secondary h-owner" type="button" data-action="open-app">Owner sign in <svg class="icon"><use href="#i-arrow-right"/></svg></button>
-    </header>
+  <div id="site" class="product-site anchor-original">
+    <header class="a-header"><a href="#home" class="p-brand" aria-label="ANCHOR home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><nav aria-label="Main navigation"><a href="#product">Product</a><a href="#how-it-works">How it works</a><a href="#pilot">Pilot</a></nav><button class="a-signin" data-action="open-app" type="button">Owner sign in <svg class="icon"><use href="#i-arrow-right"/></svg></button></header>
     <main id="home">
-      <section class="h-hero p-wrap" aria-labelledby="ed-title">
-        <figure class="h-product-photo">
-          <img src="/assets/anchor-module-concept.svg" alt="Illustration of a compact black ANCHOR motion alarm module, designed to be concealed inside a scooter or bicycle frame." width="900" height="790" fetchpriority="high"/>
-          <figcaption>Product design concept &mdash; not final hardware</figcaption>
-        </figure>
-        <div class="h-hero-copy">
-          <p class="h-product-name">ANCHOR Module</p>
-          <h1 id="ed-title">A hidden anti-theft alarm for bikes and scooters.</h1>
-          <p class="h-lead">Designed to sit inside your frame and sound an alarm when your ride is disturbed. Keep the lock you already use.</p>
-          <div class="h-specs"><span>Internal installation</span><span>Motion detection</span><span>Audible alarm</span></div>
-          <a class="p-button p-primary h-main-cta" href="/prototype.html">Try the prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a>
-          <p class="h-availability">Prototype in field testing. Not yet available for purchase.</p>
+      <section class="a-hero" aria-labelledby="ed-title">
+        <div class="a-hero-copy">
+          <p class="a-category">Scooter &amp; bike security</p>
+          <h1 id="ed-title">Your lock.<br/>Smarter<br/>security.</h1>
+          <p class="a-lead">A hidden anti-theft module for bikes and scooters, designed to fit inside the frame. Detect movement, sound an alarm, and keep your ride's details ready.</p>
+          <div class="a-actions"><button type="button" class="a-button a-primary" data-action="open-app">Open workspace <svg class="icon"><use href="#i-arrow-right"/></svg></button><a class="a-button a-secondary" href="#product">Explore ANCHOR <svg class="icon"><use href="#i-arrow-right"/></svg></a></div>
+          <a href="/prototype.html" class="a-demo-link">Try the interactive prototype <span aria-hidden="true">↗</span></a>
         </div>
+        <figure class="a-hero-art"><img src="/assets/anchor-hero-orange.svg" alt="Concept illustration of a compact black ANCHOR security module on an orange background" width="900" height="790" fetchpriority="high"/><figcaption>ANCHOR Module <span>Design concept · not final hardware</span></figcaption></figure>
       </section>
-      <section id="product" class="h-install" aria-labelledby="install-title">
-        <div class="p-wrap h-install-grid">
-          <div class="h-install-copy"><p class="h-overline">Inside the frame</p><h2 id="install-title">Out of sight.<br/>Not out of mind.</h2><p>Unlike an external alarm, ANCHOR is being designed for a compatible internal frame space or existing compartment, where the module is less visible.</p><p class="h-small">Final fit, battery life and alarm performance inside different frames still require testing.</p></div>
-          <figure class="h-install-figure"><img src="/assets/anchor-frame-cutaway.svg" alt="Conceptual cutaway of a bicycle frame and scooter deck showing the module located within an existing internal space." width="1000" height="640" loading="lazy"/><figcaption>Illustrative placement only. Compatibility varies by vehicle.</figcaption></figure>
-        </div>
+      <div class="a-underhero"><span>Keep your existing lock.</span><span>Hidden hardware + companion web platform.</span><span>Early pilot · not yet for sale.</span></div>
+      <section id="product" class="a-section a-install">
+        <div class="a-install-copy"><p class="a-category">The ANCHOR Module</p><h2>Hidden inside.<br/>Another layer of security.</h2><p>Designed for an existing internal frame space or compartment, rather than an exposed attachment. The prototype senses motion and sounds a local alarm.</p><p class="a-small">Final fit, battery life and wireless performance are still being tested.</p></div>
+        <figure><img src="/assets/anchor-frame-cutaway.svg" alt="Illustrative cutaways showing the intended internal module placement in a bike and scooter" width="1000" height="640" loading="lazy"/><figcaption>Conceptual placement. Compatibility varies by vehicle.</figcaption></figure>
       </section>
-      <section id="how-it-works" class="p-wrap h-system" aria-labelledby="system-title">
-        <div class="h-section-head"><h2 id="system-title">One module. More peace of mind.</h2><p>Keep your lock. Add motion sensing and a local alarm. Use the companion workspace to stay organized.</p></div>
-        <div class="h-system-grid">
-          <article><span class="h-number">01</span><h3>Detect movement</h3><p>The hardware prototype senses motion and sounds an audible alarm.</p><small>Hardware pilot</small></article>
-          <article><span class="h-number">02</span><h3>Find your ride</h3><p>Use your own AirTag with Apple Find My for separate location tracking.</p><small>AirTag sold separately</small></article>
-          <article><span class="h-number">03</span><h3>Respond</h3><p>Save your vehicle details and prepare an incident report in ANCHOR Workspace.</p><small>Web prototype</small></article>
+      <section id="how-it-works" class="a-section a-workflow">
+        <div class="a-workflow-title"><p class="a-category">How it works</p><h2>Detect. Locate. Respond.</h2><p>Keep your physical lock. Add the module and use the ANCHOR Workspace to stay prepared.</p></div>
+        <div class="a-feature-list">
+          <article><span>01</span><div><h3>Detect movement</h3><p>A motion-sensitive alarm warns people nearby when your ride is disturbed.</p></div><small>Hardware pilot</small></article>
+          <article><span>02</span><div><h3>Locate your ride</h3><p>Use your own AirTag with Apple Find My, separately from ANCHOR.</p></div><small>External service</small></article>
+          <article><span>03</span><div><h3>Respond with confidence</h3><p>Store serial numbers, vehicle records and prepare an incident summary in your private workspace.</p></div><small>Working web prototype</small></article>
         </div>
-        <div class="h-connected"><strong>Coming next: remote motion alerts.</strong><span>Hardware-to-web connectivity and phone notifications are still in development.</span><a href="/prototype.html">See the simulated workflow <svg class="icon"><use href="#i-arrow-right"/></svg></a></div>
+        <div class="a-connected"><p><strong>Remote alerts are next.</strong> Hardware-to-web communication and phone notifications remain in development.</p><a href="/prototype.html">See the simulated workflow ↗</a></div>
       </section>
       <section id="pilot" class="h-field">
         <div class="p-wrap">
@@ -106,14 +97,14 @@
           <details><summary>Can ANCHOR send motion alerts to my phone?</summary><p>The hardware alarm has been piloted. Remote hardware-to-web and phone notifications are still in development. Our interactive prototype illustrates the intended experience with simulated events.</p></details>
         </div>
       </section>
-      <section class="h-final"><div class="p-wrap h-final-inner"><div><p class="h-overline">ANCHOR Workspace</p><h2>See how it works.</h2><p>Explore the intended owner experience without creating an account.</p></div><a class="p-button p-primary" href="/prototype.html">Launch prototype <svg class="icon"><use href="#i-arrow-right"/></svg></a></div></section>
+      <section class="a-final"><div><p class="a-category">ANCHOR Workspace</p><h2>It starts with your ride.</h2><p>Create your vehicle record, explore the security workflow and prepare for the unexpected.</p></div><div class="a-final-actions"><button class="a-button a-primary" data-action="open-app" type="button">Open workspace <svg class="icon"><use href="#i-arrow-right"/></svg></button><a href="/prototype.html" class="a-demo-link">Try without an account ↗</a></div></section>
     </main>
-    <footer class="p-footer"><div class="p-wrap"><a class="p-brand" href="#home"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><span>Student-led project at Georgia Tech &middot; &copy; <span id="year">2026</span> ANCHOR</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></div></footer>
+    <footer class="a-footer"><a href="#home" class="p-brand"><img src="/assets/anchor-mark.png" alt=""/>ANCHOR</a><span>Student-led project at Georgia Tech · © <span id="year">2026</span> ANCHOR</span><div><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div></footer>
   </div>
   <div id="app-root" class="hidden"></div>
   <div id="modal-layer" class="modal-layer hidden" role="presentation"></div>
-  <script src="/config.js?v=20261207-product"></script>
-  <script src="/src/backend.js?v=20261207-product"></script>
-  <script src="/src/app.js?v=20261207-product"></script>
+  <script src="/config.js?v=20261207-anchor"></script>
+  <script src="/src/backend.js?v=20261207-anchor"></script>
+  <script src="/src/app.js?v=20261207-anchor"></script>
 </body>
 </html>
